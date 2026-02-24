@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <rect width="500" height="500" fill="white"/>
+  <text x="250" y="35" text-anchor="middle" font-size="16" font-weight="bold">Activity Diagram - Order Status Workflow</text>
+  <rect x="175" y="80" width="150" height="50" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="250" y="112" text-anchor="middle">PENDING</text>
+  <path d="M 250 130 L 250 165" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="175" y="165" width="150" height="50" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="250" y="197" text-anchor="middle">CONFIRMED</text>
+  <path d="M 250 215 L 250 250" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="175" y="250" width="150" height="50" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="250" y="282" text-anchor="middle">PROCESSING</text>
+  <path d="M 250 300 L 250 335" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="175" y="335" width="150" height="50" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="250" y="367" text-anchor="middle">SHIPPED</text>
+  <path d="M 250 385 L 250 420" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="175" y="420" width="150" height="50" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="250" y="452" text-anchor="middle">DELIVERED</text>
+  <text x="380" y="250" font-size="11">Cancel (restore inventory)</text>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><polygon points="0 0, 8 4, 0 8" fill="#333"/></marker></defs>
+</svg>

@@ -1,0 +1,63 @@
+# FashionHub Retail - Central config (env vars override all)
+spring:
+  application:
+    name: fashionhub-retail-backend
+  flyway:
+    enabled: ${FLYWAY_ENABLED:true}
+    baseline-on-migrate: true
+
+server:
+  port: ${SERVER_PORT:8080}
+
+# Database - use SPRING_DATASOURCE_URL, MYSQL_USER, MYSQL_PASSWORD or profile
+spring.datasource:
+  url: ${SPRING_DATASOURCE_URL:jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/${MYSQL_DATABASE:fashionhub_retail}?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&createDatabaseIfNotExist=true}
+  username: ${MYSQL_USER:root}
+  password: ${MYSQL_PASSWORD:root}
+  driver-class-name: com.mysql.cj.jdbc.Driver
+
+spring.jpa:
+  hibernate:
+    ddl-auto: ${JPA_DDL_AUTO:update}
+  show-sql: false
+  properties:
+    hibernate:
+      dialect: org.hibernate.dialect.MySQLDialect
+      format_sql: true
+
+spring.datasource.hikari:
+  maximum-pool-size: ${HIKARI_MAX_POOL:20}
+  minimum-idle: 5
+  connection-timeout: 30000
+
+spring.jackson:
+  serialization:
+    write-dates-as-timestamps: false
+  time-zone: UTC
+
+# App config
+springdoc:
+  api-docs:
+    path: /api/v1/docs
+  swagger-ui:
+    path: /api/v1/swagger-ui.html
+    enabled: ${SWAGGER_ENABLED:true}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:9a2f8c4e6b0d71f3e8b9c0d1a2f3e4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+  rate-limit:
+    enabled: ${RATE_LIMIT_ENABLED:true}
+    requests-per-minute: ${RATE_LIMIT_RPM:100}
+  features:
+    analytics: ${FEATURE_ANALYTICS:true}
+    tracking: ${FEATURE_TRACKING:true}
+
+logging:
+  level:
+    com.fashionhub: ${LOG_LEVEL_APP:INFO}
+    org.springframework.web: WARN
+    org.hibernate.SQL: WARN

@@ -1,0 +1,14 @@
+# Dev profile - verbose, H2 option
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  sql:
+    init:
+      mode: always
+
+logging:
+  level:
+    com.fashionhub: DEBUG
+    org.hibernate.SQL: DEBUG

@@ -1,0 +1,19 @@
+# Prod profile - secure defaults
+spring:
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: validate
+  sql:
+    init:
+      mode: never
+
+app:
+  rate-limit:
+    enabled: true
+    requests-per-minute: 60
+
+logging:
+  level:
+    com.fashionhub: INFO
+    org.springframework: WARN

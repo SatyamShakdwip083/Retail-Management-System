@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="white"/>
+  <text x="400" y="30" text-anchor="middle" font-size="16" font-weight="bold">Use Case Diagram - FashionHub Retail Management System</text>
+  <rect x="40" y="80" width="120" height="60" rx="5" fill="#e8f4f8" stroke="#2c5282" stroke-width="2"/>
+  <text x="100" y="110" text-anchor="middle">Store Manager</text>
+  <rect x="40" y="160" width="120" height="60" rx="5" fill="#e8f4f8" stroke="#2c5282" stroke-width="2"/>
+  <text x="100" y="190" text-anchor="middle">Sales Team</text>
+  <rect x="40" y="240" width="120" height="60" rx="5" fill="#e8f4f8" stroke="#2c5282" stroke-width="2"/>
+  <text x="100" y="270" text-anchor="middle">Warehouse</text>
+  <rect x="40" y="320" width="120" height="60" rx="5" fill="#e8f4f8" stroke="#2c5282" stroke-width="2"/>
+  <text x="100" y="350" text-anchor="middle">Customer</text>
+  <ellipse cx="450" cy="110" rx="90" ry="25" fill="#fff9e6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="115" text-anchor="middle" font-size="12">View Dashboard</text>
+  <ellipse cx="450" cy="170" rx="90" ry="25" fill="#fff9e6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="175" text-anchor="middle" font-size="12">Create Order</text>
+  <ellipse cx="450" cy="230" rx="90" ry="25" fill="#fff9e6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="235" text-anchor="middle" font-size="12">Update Inventory</text>
+  <ellipse cx="450" cy="290" rx="90" ry="25" fill="#fff9e6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="295" text-anchor="middle" font-size="12">Track Order</text>
+  <ellipse cx="450" cy="350" rx="90" ry="25" fill="#fff9e6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="355" text-anchor="middle" font-size="12">View Analytics</text>
+  <line x1="160" y1="110" x2="360" y2="110" stroke="#333" stroke-width="1"/>
+  <line x1="160" y1="190" x2="360" y2="170" stroke="#333" stroke-width="1"/>
+  <line x1="160" y1="270" x2="360" y2="230" stroke="#333" stroke-width="1"/>
+  <line x1="160" y1="350" x2="360" y2="290" stroke="#333" stroke-width="1"/>
+</svg>
